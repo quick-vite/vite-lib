@@ -1,0 +1,46 @@
+{
+	"compilerOptions": {
+		"tsBuildInfoFile": "./node_modules/.tmp/tsconfig.tsbuildinfo",
+		"target": "ES2022",
+		"lib": [
+			"ES2023",
+			"DOM"
+		],
+		"module": "ESNext",
+		"skipLibCheck": true,
+
+		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"isolatedModules": true,
+		"moduleDetection": "force",
+		"noEmit": true,
+		"allowJs": true,
+
+		"strict": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedSideEffectImports": true,
+
+		"declaration": true,
+		"declarationDir": "./dist",
+		"declarationMap": true,
+
+		"jsx": "preserve",
+
+		"types": [
+			"./src/vite-env.d.ts",
+			"./types/vite-plugin-multiple.d.ts"
+		]
+	},
+	
+	"include": [
+		"./vite.config.mts",
+		"./src/*.*",
+		"./static/*.*"
+	],
+	"exclude": [
+		"src/github-pages-solidjs/src/",
+		"src/github-pages-solidjs/vite.config.mts"
+	]
+}

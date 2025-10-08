@@ -1,0 +1,50 @@
+{
+  "name": "@quick-vite/vite-lib",
+  "description": "A basic setup to use vite for compiling libraries.",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ts",
+    "lib",
+    "vite"
+  ],
+  "packageManager": "pnpm@9.1.1",
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/quick-vite/vite-lib"
+  },
+  "bugs": {
+    "type": "github",
+    "url": "https://github.com/quick-vite/vite-lib"
+  },
+  "homepage": "https://github.com/quick-vite/vite-lib",
+  "readme": "https://github.com/quick-vite/vite-lib#readme",
+  "exports": {
+    ".": {
+      "import": "./dist/github-pages-config.js",
+      "types": "./dist/github-pages-config/_module.d.mts"
+    }
+  },
+  "files": [
+    "./src",
+    "./dist",
+    "./LICENSE",
+    "./README.md"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --mode development --watch",
+    "build": "vite build",
+    "test": "vitest"
+  },
+  "peerDependencies": {
+    "vite": "^7.1.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "rollup": "^4.52.3",
+    "typescript": "^5.9.2",
+    "vite-plugin-dts": "^4.5.4",
+    "vite": "^7.1.7"
+  }
+}
