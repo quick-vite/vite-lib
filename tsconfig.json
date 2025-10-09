@@ -27,18 +27,13 @@
 		"declarationMap": true,
 
 		"jsx": "preserve",
-
-		"types": [
-			"./src/vite-env.d.ts",
-			"./types/vite-plugin-multiple.d.ts"
-		]
 	},
 	
 	"include": [
 		"./vite.config.mts",
 		"./src/*.*",
 		"./static/*.*"
-	],
+, "src/folder/_module2.mts"	],
 	"exclude": [
 		"src/github-pages-solidjs/src/",
 		"src/github-pages-solidjs/vite.config.mts"

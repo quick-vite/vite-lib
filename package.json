@@ -8,6 +8,10 @@
     "lib",
     "vite"
   ],
+  "type": "module",
+  "module": "./dist/_module.js",
+  "types": "./dist/_module.d.mts",
+  "main": "./dist/_module.cjs",
   "packageManager": "pnpm@9.1.1",
   "repository": {
     "type": "github",
@@ -21,9 +25,20 @@
   "readme": "https://github.com/quick-vite/vite-lib#readme",
   "exports": {
     ".": {
-      "import": "./dist/github-pages-config.js",
-      "types": "./dist/github-pages-config/_module.d.mts"
-    }
+      "import": "./dist/_module.js",
+      "node": "./dist/_module.js",
+      "types": "./dist/_module.d.mts",
+      "require": "./dist/_module.cjs",
+      "default": "./dist/_module.cjs"
+    },
+    "./lib": {
+      "import": "./dist/lib.js",
+      "node": "./dist/lib.js",
+      "types": "./dist/folder/_module2.d.mts",
+      "require": "./dist/lib.cjs",
+      "default": "./dist/lib.cjs"
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "./src",
@@ -31,7 +46,6 @@
     "./LICENSE",
     "./README.md"
   ],
-  "type": "module",
   "scripts": {
     "dev": "vite build --mode development --watch",
     "build": "vite build",
@@ -42,6 +56,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.5.2",
+    "@types/rollup": "^0.54.0",
     "rollup": "^4.52.3",
     "typescript": "^5.9.2",
     "vite-plugin-dts": "^4.5.4",
